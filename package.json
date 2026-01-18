@@ -1,0 +1,39 @@
+{
+    "name": "@devanshusinha/featureflag-sdk",
+    "version": "1.0.0",
+    "description": "TypeScript SDK for Flagship Feature Flag Platform",
+    "main": "dist/index.js",
+    "module": "dist/index.mjs",
+    "types": "dist/index.d.ts",
+    "files": [
+        "dist"
+    ],
+    "scripts": {
+        "build": "tsup src/index.ts --format cjs,esm --dts --external react",
+        "dev": "tsup src/index.ts --format cjs,esm --dts --watch",
+        "test": "vitest",
+        "prepublishOnly": "npm run build"
+    },
+    "keywords": [
+        "feature-flags",
+        "ab-testing",
+        "experiments",
+        "rollout"
+    ],
+    "author": "Devanshu",
+    "license": "MIT",
+    "devDependencies": {
+        "@types/react": "^18.0.0",
+        "react": "^18.0.0",
+        "tsup": "^8.0.0",
+        "typescript": "^5.0.0",
+        "vitest": "^1.0.0"
+    },
+    "peerDependencies": {
+        "react": "^17.0.0 || ^18.0.0"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/devanshu/featureflag-sdk"
+    }
+}
